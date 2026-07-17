@@ -1,20 +1,31 @@
-# PulseView Dashboard
+# PulseView – Performance Dashboard
 
-A modern, responsive analytics dashboard built using React, TypeScript, Vite, Tailwind CSS, Recharts, and Framer Motion.
+A modern, responsive performance dashboard built using **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **Recharts**, and **Framer Motion**.
 
-## 🚀 Features
+## 🚀 Live Demo
 
-- 📊 KPI Cards with icons and growth indicators
+**Live Application:**  
+https://pulseview-performance-dashboard.vercel.app
+
+**GitHub Repository:**  
+https://github.com/aradhya1304/pulseview-performance-dashboard
+
+---
+
+## ✨ Features
+
+- 📊 KPI Cards with growth indicators
 - 📈 Revenue Trend Line Chart
-- 🥧 Sales by Region Pie Chart
+- 🥧 Sales Distribution Pie Chart
 - 📋 Recent Transactions Table
-- 🌙 Modern Dark Theme
-- 📱 Responsive Dashboard Layout
-- ✨ Smooth Hover Animations
-- 🔍 Search Bar
-- 🧭 Sidebar Navigation
+- 📱 Responsive Dashboard
+- 🎨 Modern Dark UI
+- ⚡ Smooth animations with Framer Motion
+- 🧩 Component-based architecture
 
-## 🛠️ Tech Stack
+---
+
+## 🛠 Tech Stack
 
 - React
 - TypeScript
@@ -23,6 +34,8 @@ A modern, responsive analytics dashboard built using React, TypeScript, Vite, Ta
 - Recharts
 - Framer Motion
 - Lucide React
+
+---
 
 ## 📂 Project Structure
 
@@ -39,23 +52,27 @@ src/
 └── data/
 ```
 
-## ▶️ Getting Started
+---
+
+## ▶️ Run Locally
 
 ```bash
+git clone https://github.com/aradhya1304/pulseview-performance-dashboard.git
+cd pulseview-performance-dashboard
 npm install
 npm run dev
 ```
 
-## 🏗️ Build
+---
+
+## 🏗 Build
 
 ```bash
 npm run build
 ```
 
-## 📌 Future Improvements
+---
 
-- Advanced filtering
-- Virtualized data table
-- Performance metrics panel
-- Theme persistence
-- Live API integration
+## 📄 License
+
+This project was developed as part of the **Frontend R&D Assignment**.
